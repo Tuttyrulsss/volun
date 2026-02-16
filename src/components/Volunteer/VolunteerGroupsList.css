@@ -1,0 +1,123 @@
+.groups-list h2 {
+  margin-top: 0;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.empty-message {
+  text-align: center;
+  color: #999;
+  padding: 40px 20px;
+  font-size: 16px;
+}
+
+.groups-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.group-card {
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 20px;
+  transition: all 0.3s;
+  background: white;
+}
+
+.group-card:hover {
+  border-color: #667eea;
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.1);
+}
+
+.group-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 15px;
+}
+
+.group-header h3 {
+  margin: 0;
+  color: #333;
+  flex: 1;
+}
+
+.badge-member {
+  background: #4caf50;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  white-space: nowrap;
+  margin-left: 10px;
+}
+
+.group-description {
+  color: #666;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.group-info {
+  background: #f5f7fa;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.group-info p {
+  margin: 8px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+.group-info strong {
+  color: #333;
+}
+
+.group-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.telegram-link {
+  flex: 1;
+  padding: 10px;
+  background: #0088cc;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.telegram-link:hover {
+  background: #0077b5;
+}
+
+.join-button {
+  flex: 1;
+  padding: 10px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.join-button:hover:not(.joined) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.join-button.joined {
+  background: #ccc;
+  cursor: not-allowed;
+}

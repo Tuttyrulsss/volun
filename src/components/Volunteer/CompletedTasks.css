@@ -1,0 +1,193 @@
+.completed-tasks h2 {
+  margin-top: 0;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.completed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.completed-card {
+  border: 2px solid #e8f5e9;
+  border-radius: 10px;
+  padding: 20px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s;
+}
+
+.completed-card:hover {
+  border-color: #4caf50;
+  box-shadow: 0 5px 20px rgba(76, 175, 80, 0.15);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.card-header h3 {
+  margin: 0;
+  color: #333;
+  flex: 1;
+  font-size: 18px;
+}
+
+.status-badge {
+  background: #4caf50;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  margin-left: 10px;
+}
+
+.card-meta {
+  background: #fafafa;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.card-meta p {
+  margin: 6px 0;
+  color: #666;
+  font-size: 13px;
+}
+
+.location,
+.initiator {
+  font-weight: 500;
+  color: #555;
+}
+
+.date {
+  color: #999;
+  font-size: 12px;
+}
+
+.photos-section {
+  margin: 15px 0;
+}
+
+.photos-section h4 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 14px;
+}
+
+.photos-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.completion-photo {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #e0e0e0;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.completion-photo:hover {
+  border-color: #667eea;
+  transform: scale(1.02);
+}
+
+.reactions-section {
+  background: #f5f7ff;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.reactions-title {
+  margin: 0 0 12px 0;
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.reactions {
+  display: flex;
+  gap: 10px;
+}
+
+.reaction-button {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.reaction-button:hover {
+  border-color: #667eea;
+  background: #f5f7ff;
+}
+
+.reaction-button.active {
+  border-color: #667eea;
+  background: #667eea;
+  color: white;
+}
+
+.comments-section {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.comments-section h4 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 14px;
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.comment {
+  background: #fafafa;
+  padding: 10px;
+  border-radius: 6px;
+  border-left: 3px solid #667eea;
+}
+
+.comment-author {
+  margin: 0 0 5px 0;
+  color: #333;
+  font-size: 13px;
+}
+
+.comment-text {
+  margin: 0 0 5px 0;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.comment-date {
+  margin: 0;
+  color: #999;
+  font-size: 11px;
+}
